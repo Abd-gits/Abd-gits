@@ -1,16 +1,14 @@
-## Hi there 👋
+# Hi, I'm Abdullah Al Zubair
 
-<!--
-**Abd-gits/Abd-gits** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am deeply committed to ensuring a safe and secure digital environment for all, with a primary focus on maintaining privacy and legal compliance. My core technical interests lie in **network security**, **malware analysis**, and **proactive hacking prevention**.
 
-Here are some ideas to get you started:
+I possess a strong analytical mindset, enabling me to dissect complex security challenges, along with a dedication to continuously learning and adapting to evolving cyber threats. By leveraging my technical curiosity and commitment to digital safety, I aim to protect organizational assets and actively contribute to achieving robust security goals.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Core Focus Areas
+- Network Security & Defense
+- Malware Analysis & Threat Research
+- Proactive Intrusion / Hacking Prevention
+- Privacy, Governance & Legal Compliance
+
+## Currently Building
+- Hands-on lab notes, study breakdowns, and security documentation
